@@ -41,6 +41,7 @@ htmlcov/
 .tox/
 .nox/
 .coverage
+.claude
 .coverage.*
 .cache
 nosetests.xml
@@ -205,3 +206,12 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+*.pb
